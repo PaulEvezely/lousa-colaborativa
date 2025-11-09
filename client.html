@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lousa Colaborativa</title>
+  <script src="https://cdn.jsdelivr.net/npm/@jaames/iro@5"></script>
+  <link rel="stylesheet" href="./css/styles.css">
+</head>
+
+<body>
+  <h1>Lousa Colaborativa</h1>
+  <div class="canvas-container">
+
+    <div class="toolbar">
+      <button class="tool-button active" id="penBtn" title="Caneta">✏️</button>
+      <button class="tool-button" id="eraserBtn" title="Borracha">🧹</button>
+      <button class="tool-button" id="colorPickerBtn" title="Selecionar Cor">🎨</button>
+
+      <div class="palette" id="palette"></div>
+
+      <div id="color-picker-container" style="display: none; position: absolute; top: 70px; left: 10px; z-index: 10;"></div>
+
+      <div class="palette" id="palette">
+        <div class="color-swatch" style="--swatch-color:#000000; background:var(--swatch-color)" data-color="#000000"
+          aria-label="Preto"></div>
+        <div class="color-swatch" style="--swatch-color:#ff0000; background:var(--swatch-color)" data-color="#ff0000"
+          aria-label="Vermelho"></div>
+        <div class="color-swatch" style="--swatch-color:#ffa500; background:var(--swatch-color)" data-color="#ffa500"
+          aria-label="Laranja"></div>
+        <div class="color-swatch" style="--swatch-color:#ffff00; background:var(--swatch-color)" data-color="#ffff00"
+          aria-label="Amarelo"></div>
+        <div class="color-swatch" style="--swatch-color:#008000; background:var(--swatch-color)" data-color="#008000"
+          aria-label="Verde"></div>
+        <div class="color-swatch" style="--swatch-color:#00ffff; background:var(--swatch-color)" data-color="#00ffff"
+          aria-label="Ciano"></div>
+        <div class="color-swatch" style="--swatch-color:#0000ff; background:var(--swatch-color)" data-color="#0000ff"
+          aria-label="Azul"></div>
+        <div class="color-swatch" style="--swatch-color:#800080; background:var(--swatch-color)" data-color="#800080"
+          aria-label="Roxo"></div>
+        <div class="color-swatch" style="--swatch-color:#ff00ff; background:var(--swatch-color)" data-color="#ff00ff"
+          aria-label="Magenta"></div>
+        <div class="color-swatch" style="--swatch-color:#ffffff; background:var(--swatch-color); border:1px solid #ccc;"
+          data-color="#ffffff" aria-label="Branco"></div>
+      </div>
+
+
+
+    </div>
+    <canvas id="whiteboard"></canvas>
+  </div>
+  <script src="./client.js"></script>
+</body>
+
+</html>
